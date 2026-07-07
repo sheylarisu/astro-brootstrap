@@ -1,8 +1,12 @@
 body {
-	background-color: #f8f9fa;
+background-color: #f8a473f3;    
 }
 
-p {
-    font-size: 3rem;
-    color: #5e5b5b;
+header {
+    background-color:  rgb(12, 8, 6);
+    color: #ffebeb;
+    padding: 10px 0px;
+    font-size: 1.5rem;
+    text-align: center;         
+    
 }   

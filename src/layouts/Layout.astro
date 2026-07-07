@@ -1,5 +1,6 @@
 ---
 import "../css/style.css";
+import Header from "../components/Header.astro";
 ---
 <!doctype html>
 <html lang="en">
@@ -9,7 +10,7 @@ import "../css/style.css";
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>Astro bootstrap</title>
 		<link
 			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
 			rel="stylesheet"
@@ -19,7 +20,7 @@ import "../css/style.css";
 	</head>
 	<body>
 		
-			<p>esto aparece en tadas las paginas</p>
+		<Header />
 	
 		<slot />
 
